@@ -1,0 +1,10 @@
+10.0.0.101 - alice [21/Aug/2026:09:00:01 +0000] "GET /index.html HTTP/1.1" 200 2326
+10.0.0.102 - bob [21/Aug/2026:09:00:05 +0000] "GET /about.html HTTP/1.1" 200 1450
+10.0.0.103 - carol [21/Aug/2026:09:00:10 +0000] "GET /missing.html HTTP/1.1" 404 512
+10.0.0.104 - david [21/Aug/2026:09:00:14 +0000] "GET /products HTTP/1.1" 200 3980
+10.0.0.105 - eve [21/Aug/2026:09:00:19 +0000] "POST /checkout HTTP/1.1" 500 128
+10.0.0.201 - frank [21/Aug/2026:09:01:02 +0000] "GET /old-page HTTP/1.1" 301 0
+10.0.0.205 - grace [21/Aug/2026:09:01:08 +0000] "GET /contact HTTP/1.1" 200 987
+10.0.0.250 - hank [21/Aug/2026:09:01:15 +0000] "GET /admin HTTP/1.1" 403 256
+10.0.0.280 - ivy [21/Aug/2026:09:01:22 +0000] "GET /pricing HTTP/1.1" 200 1120
+10.0.0.310 - jack [21/Aug/2026:09:01:30 +0000] "GET /api/orders HTTP/1.1" 502 64

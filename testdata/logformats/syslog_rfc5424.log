@@ -1,0 +1,10 @@
+<34>1 2026-08-21T09:00:01.000Z web01.example.com sshd 1101 ID1 [meta seq="101"] Accepted publickey for alice from 10.0.0.101 port 51122 ssh2
+<86>1 2026-08-21T09:00:05.000Z web01.example.com cron 1102 ID2 [meta seq="102"] (bob) CMD (run-parts /etc/cron.hourly)
+<75>1 2026-08-21T09:00:10.000Z web01.example.com nginx 1103 ID3 [meta seq="103"] connect from carol (10.0.0.103) failed: connection refused
+<38>1 2026-08-21T09:00:14.000Z web01.example.com sshd 1104 ID4 [meta seq="104"] session opened for user david by (uid=0)
+<27>1 2026-08-21T09:00:19.000Z web01.example.com kernel 1105 ID5 [meta seq="105"] Out of memory: Killed process 1105 (worker)
+<134>1 2026-08-21T09:01:02.000Z web01.example.com systemd 201 ID6 [meta seq="201"] Started nginx.service
+<86>1 2026-08-21T09:01:08.000Z web01.example.com cron 205 ID7 [meta seq="205"] (grace) CMD (backup.sh)
+<75>1 2026-08-21T09:01:15.000Z web01.example.com sshd 250 ID8 [meta seq="250"] Failed password for hank from 10.0.0.250 port 51190 ssh2
+<38>1 2026-08-21T09:01:22.000Z web01.example.com sshd 280 ID9 [meta seq="280"] session opened for user ivy by (uid=0)
+<27>1 2026-08-21T09:01:30.000Z web01.example.com kernel 310 ID10 [meta seq="310"] Out of memory: Killed process 310 (worker)

@@ -1,0 +1,10 @@
+{"log":"server started on :8080\n","stream":"stdout","time":"2026-08-21T09:00:01.100000000Z"}
+{"log":"accepted connection from 10.0.0.102\n","stream":"stdout","time":"2026-08-21T09:00:05.100000000Z"}
+{"log":"warning: slow query took 2.3s\n","stream":"stderr","time":"2026-08-21T09:00:10.100000000Z"}
+{"log":"accepted connection from 10.0.0.104\n","stream":"stdout","time":"2026-08-21T09:00:14.100000000Z"}
+{"log":"error: database connection lost, retrying\n","stream":"stderr","time":"2026-08-21T09:00:19.100000000Z"}
+{"log":"reconnected to database\n","stream":"stdout","time":"2026-08-21T09:01:02.100000000Z"}
+{"log":"accepted connection from 10.0.0.205\n","stream":"stdout","time":"2026-08-21T09:01:08.100000000Z"}
+{"log":"warning: disk usage above 80%\n","stream":"stderr","time":"2026-08-21T09:01:15.100000000Z"}
+{"log":"accepted connection from 10.0.0.280\n","stream":"stdout","time":"2026-08-21T09:01:22.100000000Z"}
+{"log":"error: out of memory, restarting worker\n","stream":"stderr","time":"2026-08-21T09:01:30.100000000Z"}

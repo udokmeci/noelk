@@ -1,0 +1,10 @@
+2026-08-21 09:00:01 server started on port 8080
+2026-08-21 09:00:05 accepted connection from 10.0.0.12
+2026-08-21 09:00:10 warning: slow query took 2.3s
+2026-08-21 09:00:14 accepted connection from 10.0.0.14
+2026-08-21 09:00:19 error: database connection lost, retrying
+2026-08-21 09:01:02 reconnected to database
+2026-08-21 09:01:08 accepted connection from 10.0.0.20
+2026-08-21 09:01:15 warning: disk usage above 80%
+2026-08-21 09:01:22 accepted connection from 10.0.0.22
+2026-08-21 09:01:30 error: out of memory, restarting worker

@@ -1,0 +1,11 @@
+id	timestamp	name	address	status_code	level
+101	2026-08-21T09:00:01Z	Alice Johnson	12 Elm St, Springfield	200	info
+102	2026-08-21T09:00:05Z	Bob Smith	88 Oak Ave, Shelbyville	200	info
+103	2026-08-21T09:00:10Z	Carol Diaz	5 Pine Rd, Ogdenville	404	warn
+104	2026-08-21T09:00:14Z	David Lee	77 Birch Blvd, Capital City	200	info
+105	2026-08-21T09:00:19Z	Eve Turner	3 Cedar Ct, North Haverbrook	500	error
+201	2026-08-21T09:01:02Z	Frank Wu	46 Maple Dr, Springfield	301	info
+205	2026-08-21T09:01:08Z	Grace Kim	19 Willow Way, Shelbyville	200	info
+250	2026-08-21T09:01:15Z	Hank Osei	64 Spruce St, Ogdenville	403	warn
+280	2026-08-21T09:01:22Z	Ivy Novak	31 Aspen Ln, Capital City	200	info
+310	2026-08-21T09:01:30Z	Jack Ferro	8 Poplar Pl, North Haverbrook	502	error

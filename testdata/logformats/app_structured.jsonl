@@ -1,0 +1,10 @@
+{"level":"info","ts":"2026-08-21T09:00:01Z","msg":"request completed","id":101,"name":"Alice Johnson","status_code":200}
+{"level":"info","ts":"2026-08-21T09:00:05Z","msg":"request completed","id":102,"name":"Bob Smith","status_code":200}
+{"level":"warn","ts":"2026-08-21T09:00:10Z","msg":"not found","id":103,"name":"Carol Diaz","status_code":404}
+{"level":"info","ts":"2026-08-21T09:00:14Z","msg":"request completed","id":104,"name":"David Lee","status_code":200}
+{"level":"error","ts":"2026-08-21T09:00:19Z","msg":"internal error","id":105,"name":"Eve Turner","status_code":500}
+{"level":"info","ts":"2026-08-21T09:01:02Z","msg":"redirect","id":201,"name":"Frank Wu","status_code":301}
+{"level":"info","ts":"2026-08-21T09:01:08Z","msg":"request completed","id":205,"name":"Grace Kim","status_code":200}
+{"level":"warn","ts":"2026-08-21T09:01:15Z","msg":"forbidden","id":250,"name":"Hank Osei","status_code":403}
+{"level":"info","ts":"2026-08-21T09:01:22Z","msg":"request completed","id":280,"name":"Ivy Novak","status_code":200}
+{"level":"error","ts":"2026-08-21T09:01:30Z","msg":"bad gateway","id":310,"name":"Jack Ferro","status_code":502}
