@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"os"
 
-	"dataquery/internal/qf"
+	"github.com/udokmeci/noelk/internal/qf"
 )
 
 func main() {

@@ -1,4 +1,4 @@
-# data-query
+# noelk
 
 CLI toolkit for analyzing logs and data files (JSON, CSV, TSV, logfmt,
 whitespace-aligned tabular, and plain text) — fast, dependency-free triage
